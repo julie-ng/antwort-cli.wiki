@@ -2,7 +2,7 @@ We use modular components and YAML data to build and inline CSS for complex HTML
 
 ## Use `--partials` flag
 
-Use the `--partials` or shortcut `-p` flags with the [`build`](/gem/docs/commands#build-emailid) command to inline partials.
+Use the `--partials` or shortcut `-p` flags with the [`build` command](/julie-ng/antwort-cli/wiki/Commands#build-email_id) to inline partials.
 
 ```bash
 $ antwort build --partials newsletter
@@ -15,7 +15,7 @@ $ antwort build --partials newsletter
     create  build/newsletter-20151202102454/_newsletter.html
 ```
 
-In addition to the [files created by the `build`](/gem/docs/commands) command, the `--partial` flag adds additional files:
+In addition to the files created by the [`build` command](/julie-ng/antwort-cli/wiki/Commands#build-email_id), the `--partial` flag adds additional files:
 
 
 - all files prefixed with an underscore `_` have logic preserved.
@@ -74,10 +74,10 @@ Twig and Ruby use the same syntax for string interpolation. So the only differen
 
 ### Statements
 
-Statements generally use curly braces and percent symbol `{% … %}`{:.language-twig} wrappers around code, for example:
+Statements generally use curly braces and percent symbol `{% … %}` wrappers around code, for example:
 
 ```twig
-    {% user.merge!({clear: true}) %}
+{% user.merge!({clear: true}) %}
 ```
 
 ---
@@ -92,7 +92,7 @@ In general, helpers are treated like statements (not output) and wrapped with `{
 
 #### `partial`
 
-```ruby
+```erb
 <%= partial :'foo' %>
 <%= partial :'foo', locals: @bar %>
 ```
@@ -106,7 +106,7 @@ becomes
 
 #### `button`
 
-```ruby
+```erb
 <%= button 'Subscribe', 'https://antwort.co', color: 'blue', align: 'center' %>
 ```
 
@@ -119,7 +119,7 @@ becomes
 
 #### `image_tag`
 
-```ruby
+```erb
 <%= image_tag "#{user}-photo.jpg", width: 10, height: 10, alt: 'Caption' %>
 ```
 
@@ -170,7 +170,7 @@ Note:
 
 Example:
 
-```ruby
+```erb
 <% cats.each do |cat| %>
   …
 <% end %>
@@ -189,7 +189,7 @@ becomes
 
 behaves similarly to `each` but references index like so:
 
-```ruby
+```erb
 <% cats.each_with_index do |cat, i| %>
   <%= i %>
 <% end %>
@@ -236,7 +236,7 @@ table.product .title {
 
 Partial:
 
-```html
+```erb
 <tr>
   <td class="title"><%= name %></td>
 </tr>
@@ -248,7 +248,7 @@ Instead consider using longer selectors, e.g. `.product-title`.
 
 Certain Ruby best practices are great for legibility, but may cause problems when we try to convert syntax to something twig-like. Take extra care when doing so, for example:
 
-```ruby
+```erb
 <%= partial :foo if bar? %>
 ```
 
