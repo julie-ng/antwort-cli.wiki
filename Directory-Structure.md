@@ -44,7 +44,7 @@ The assets directory includes subfolders for your images and stylesheets.
 
 ## `build/`
 
-The `build` directory contains compiled emails with inlined CSS, which are send-ready. For more information, see [the `build` command](#).
+The `build` directory contains compiled emails with inlined CSS, which are send-ready. For more information, see [the `build` command](/julie-ng/antwort-cli/wiki/Commands#build-email_id).
 
 By default, this folder is *excluded* from your git repository.
 
