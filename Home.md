@@ -1,6 +1,6 @@
-Documentation is currently a work in progress. But thee basics are well documented. 
+Documentation is currently a work in progress. But the basics are well documented. 
 
-Antwort v1.0.0
+Antwort v1.0.0  
 Released: 31 October 2016
 
 
