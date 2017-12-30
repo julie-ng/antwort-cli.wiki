@@ -37,7 +37,7 @@ $ antwort build login-confirm
 |Flag | Shortcut | Description
 |:--|:--|:---|
 |`--all` | `-a` | Builds all emails |
-|`--partials` | `-p` | Inlines Partials. See [preserving logic](/gem/docs/preserving-logic) for more details.|
+|`--partials` | `-p` | Inlines Partials. See [preserving logic](/julie-ng/antwort-cli/wiki/Preserving-Logic) for more details.|
 |`--css-style` | `-o` | Toggles [Sass output style](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style). Possible values: `expanded`, `nested`, `compact`, or `compressed`. |
 
 ---
