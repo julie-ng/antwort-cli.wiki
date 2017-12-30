@@ -74,8 +74,8 @@ The easiest way to specify a ruby version is to use a [`.ruby-version`](https://
 2. Create a new project folder wherever you choose. `cd` to that folder. For example:
 
     ```bash
-        $ mkdir email-projects
-        $ cd email-projects
+    $ mkdir email-projects
+    $ cd email-projects
     ``` 
 
 3. Create a new file named `.ruby-version` and specify a ruby version, for example `2.2.2`.
@@ -83,8 +83,8 @@ The easiest way to specify a ruby version is to use a [`.ruby-version`](https://
 4. After saving the file, verify that rbenv works and you're using the specified ruby version, for example:
     
     ```bash
-        $ ruby -v
-        ruby 2.2.2p95 (2015-04-13 revision 50295) [x86_64-darwin13]
+    $ ruby -v
+    ruby 2.2.2p95 (2015-04-13 revision 50295) [x86_64-darwin13]
     ```
 
 5. Done! Ruby setup complete. Continue to install the Antwort Gem.
