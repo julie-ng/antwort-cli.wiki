@@ -163,7 +163,7 @@ _(Optional step, but recommended)_
 
 Constantly having to type `bundle exec` before every `antwort` command is tiring. We use <a href="http://blunder.io">Bundler</a>'s `bundle exec` command to ensure we are executing the proper versions of the gems we need. Luckily Bundler also lets us use project specific binstubs to skip that prefix.
 
-First, Make sure you've [setup rbenv exactly as described above](#setup-rbenv).
+First, Make sure you've [setup rbenv exactly as described above](#2-setup-rbenv).
 
 Then inside your project folder, for example `foo` above, type:
 
